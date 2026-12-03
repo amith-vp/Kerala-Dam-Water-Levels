@@ -16,6 +16,19 @@
     "longitude": 76.30715,
     "data": [
         {
+            "date": "03.12.2026",
+            "waterLevel": "54.21",
+            "liveStorage": "8.32",
+            "storagePercentage": "41%",
+            "inflow": "",
+            "powerHouseDischarge": "",
+            "spillwayRelease": "",
+            "totalOutflow": "3.25",
+            "outflow": "3.25",
+            "rainfall": "",
+            "remarks": "Sluice shutter opened to LBMC"
+        },
+        {
             "date": "02.12.2026",
             "waterLevel": "54.48",
             "liveStorage": "8.60",
