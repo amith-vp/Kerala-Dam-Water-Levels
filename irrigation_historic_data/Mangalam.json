@@ -9,12 +9,25 @@
     "grossStorage": "25.49",
     "liveStorageAtFRL": "25.49",
     "ruleLevel": "",
-    "blueLevel": "76",
+    "blueLevel": "76.00",
     "orangeLevel": "76.52",
-    "redLevel": "77.3",
+    "redLevel": "77.30",
     "latitude": 10.5167,
     "longitude": 76.5333,
     "data": [
+        {
+            "date": "07.12.2026",
+            "waterLevel": "75.68",
+            "liveStorage": "17.48",
+            "storagePercentage": "68%",
+            "inflow": "",
+            "powerHouseDischarge": "",
+            "spillwayRelease": "",
+            "totalOutflow": "0.00",
+            "outflow": "0.00",
+            "rainfall": "",
+            "remarks": ""
+        },
         {
             "date": "06.12.2026",
             "waterLevel": "75.68",
