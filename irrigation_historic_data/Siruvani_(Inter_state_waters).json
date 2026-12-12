@@ -16,6 +16,19 @@
     "longitude": 76.6422,
     "data": [
         {
+            "date": "12.12.2026",
+            "waterLevel": "875.38",
+            "liveStorage": "20.73",
+            "storagePercentage": "74%",
+            "inflow": "",
+            "powerHouseDischarge": "",
+            "spillwayRelease": "",
+            "totalOutflow": "0.60",
+            "outflow": "0.60",
+            "rainfall": "",
+            "remarks": "No alert levels present, as there is no spillway and reservoir operation is done by operating river sluice. Outflow is the Drinking water supply to Thamilnadu"
+        },
+        {
             "date": "11.12.2026",
             "waterLevel": "875.40",
             "liveStorage": "20.76",
