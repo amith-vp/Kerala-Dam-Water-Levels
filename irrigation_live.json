@@ -1,5 +1,5 @@
 {
-    "lastUpdate": "17.12.2026",
+    "lastUpdate": "18.12.2026",
     "dams": [
         {
             "id": "1",
@@ -19,10 +19,10 @@
             "longitude": 77.15,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "84.48",
-                    "liveStorage": "95",
-                    "storagePercentage": "97%",
+                    "date": "18.12.2026",
+                    "waterLevel": "84.49",
+                    "liveStorage": "95.09",
+                    "storagePercentage": "98%",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
@@ -51,15 +51,15 @@
             "longitude": 77.0722,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "108.84",
-                    "liveStorage": "356.80",
+                    "date": "18.12.2026",
+                    "waterLevel": "108.85",
+                    "liveStorage": "357.00",
                     "storagePercentage": "70%",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
-                    "totalOutflow": "3.40",
-                    "outflow": "3.40",
+                    "totalOutflow": "3.41",
+                    "outflow": "3.41",
                     "rainfall": "",
                     "remarks": "Outflow for power generation."
                 }
@@ -83,17 +83,17 @@
             "longitude": 76.8833,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "33.50",
-                    "liveStorage": "8.45",
-                    "storagePercentage": "78%",
+                    "date": "18.12.2026",
+                    "waterLevel": "33.40",
+                    "liveStorage": "8.42",
+                    "storagePercentage": "76%",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
-                    "totalOutflow": "27.48",
-                    "outflow": "27.48",
+                    "totalOutflow": "14.12",
+                    "outflow": "14.12",
                     "rainfall": "",
-                    "remarks": "1/5 shutters opened @ 1 cm, Head sluice opened @ 95 cm."
+                    "remarks": "1/5 shutters opened @1cm, Head sluice opened @98cm."
                 }
             ]
         },
@@ -115,17 +115,17 @@
             "longitude": 76.625,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "41.88",
-                    "liveStorage": "36.52",
-                    "storagePercentage": "99%",
+                    "date": "18.12.2026",
+                    "waterLevel": "41.80",
+                    "liveStorage": "36.20",
+                    "storagePercentage": "98%",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
-                    "totalOutflow": "28.16",
-                    "outflow": "28.16",
+                    "totalOutflow": "26.52",
+                    "outflow": "26.52",
                     "rainfall": "",
-                    "remarks": "1/6 spillway shutter opened @ 10 cm, Outflow for Drinking Water, 2/2 River sluice opened @ 10 cm each"
+                    "remarks": "1/6 spillway shutter opened @10cm, Outflow for Drinking Water, 2/2 River sluice opened @10cm each"
                 }
             ]
         },
@@ -147,17 +147,17 @@
             "longitude": 76.666,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "34.50",
+                    "date": "18.12.2026",
+                    "waterLevel": "34.60",
                     "liveStorage": "-",
                     "storagePercentage": "-",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
-                    "totalOutflow": "43.81",
-                    "outflow": "43.81",
+                    "totalOutflow": "49.97",
+                    "outflow": "49.97",
                     "rainfall": "",
-                    "remarks": "2/15 shutters opened @ 15 cm each."
+                    "remarks": "2/15 shutters opened @15cm each."
                 }
             ]
         },
@@ -179,7 +179,7 @@
             "longitude": 76.30715,
             "data": [
                 {
-                    "date": "17.12.2026",
+                    "date": "18.12.2026",
                     "waterLevel": "51.98",
                     "liveStorage": "6.11",
                     "storagePercentage": "28%",
@@ -211,10 +211,10 @@
             "longitude": 76.4667,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "70.35",
-                    "liveStorage": "107.63",
-                    "storagePercentage": "70%",
+                    "date": "18.12.2026",
+                    "waterLevel": "70.07",
+                    "liveStorage": "105.53",
+                    "storagePercentage": "69%",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
@@ -243,15 +243,15 @@
             "longitude": 76.36998,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "75.92",
-                    "liveStorage": "54.80",
+                    "date": "18.12.2026",
+                    "waterLevel": "75.86",
+                    "liveStorage": "54.25",
                     "storagePercentage": "57%",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
-                    "totalOutflow": "6.89",
-                    "outflow": "6.89",
+                    "totalOutflow": "6.47",
+                    "outflow": "6.47",
                     "rainfall": "",
                     "remarks": "Outflow for Drinking Water."
                 }
@@ -275,9 +275,9 @@
             "longitude": 76.6422,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "875.27",
-                    "liveStorage": "20.58",
+                    "date": "18.12.2026",
+                    "waterLevel": "875.24",
+                    "liveStorage": "20.54",
                     "storagePercentage": "73%",
                     "inflow": "",
                     "powerHouseDischarge": "",
@@ -307,17 +307,17 @@
             "longitude": 76.5333,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "95.95",
-                    "liveStorage": "62.17",
-                    "storagePercentage": "88%",
+                    "date": "18.12.2026",
+                    "waterLevel": "95.93",
+                    "liveStorage": "62.06",
+                    "storagePercentage": "87%",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
                     "totalOutflow": "1.66",
                     "outflow": "1.66",
                     "rainfall": "",
-                    "remarks": "River sluice opened @ 2 cm"
+                    "remarks": "River sluice opened @2cm"
                 }
             ]
         },
@@ -339,15 +339,15 @@
             "longitude": 76.8,
             "data": [
                 {
-                    "date": "17.12.2026",
+                    "date": "18.12.2026",
                     "waterLevel": "151.12",
                     "liveStorage": "2.35",
                     "storagePercentage": "12%",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
-                    "totalOutflow": "2.87",
-                    "outflow": "2.87",
+                    "totalOutflow": "0.00",
+                    "outflow": "0.00",
                     "rainfall": "",
                     "remarks": ""
                 }
@@ -371,7 +371,7 @@
             "longitude": 76.85325,
             "data": [
                 {
-                    "date": "17.12.2026",
+                    "date": "18.12.2026",
                     "waterLevel": "196.40",
                     "liveStorage": "5.55",
                     "storagePercentage": "15%",
@@ -403,15 +403,15 @@
             "longitude": 76.68381,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "108.77",
-                    "liveStorage": "100.98",
+                    "date": "18.12.2026",
+                    "waterLevel": "108.75",
+                    "liveStorage": "100.69",
                     "storagePercentage": "44%",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
-                    "totalOutflow": "4.78",
-                    "outflow": "4.78",
+                    "totalOutflow": "11.58",
+                    "outflow": "11.58",
                     "rainfall": "",
                     "remarks": "Outflow for drinking water"
                 }
@@ -435,9 +435,9 @@
             "longitude": 76.62535,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "99.52",
-                    "liveStorage": "24.65",
+                    "date": "18.12.2026",
+                    "waterLevel": "99.43",
+                    "liveStorage": "24.41",
                     "storagePercentage": "40%",
                     "inflow": "",
                     "powerHouseDischarge": "",
@@ -467,7 +467,7 @@
             "longitude": 76.76764,
             "data": [
                 {
-                    "date": "17.12.2026",
+                    "date": "18.12.2026",
                     "waterLevel": "142.80",
                     "liveStorage": "1.54",
                     "storagePercentage": "4%",
@@ -499,15 +499,15 @@
             "longitude": 76.5333,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "74.85",
-                    "liveStorage": "15.27",
-                    "storagePercentage": "60%",
+                    "date": "18.12.2026",
+                    "waterLevel": "74.72",
+                    "liveStorage": "14.92",
+                    "storagePercentage": "58%",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
-                    "totalOutflow": "3.87",
-                    "outflow": "3.87",
+                    "totalOutflow": "3.85",
+                    "outflow": "3.85",
                     "rainfall": "",
                     "remarks": ""
                 }
@@ -531,17 +531,17 @@
             "longitude": 76.7667,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "181.50",
+                    "date": "18.12.2026",
+                    "waterLevel": "182.00",
                     "liveStorage": "-",
                     "storagePercentage": "-",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
-                    "totalOutflow": "6.80",
-                    "outflow": "6.80",
+                    "totalOutflow": "6.42",
+                    "outflow": "6.42",
                     "rainfall": "",
-                    "remarks": "1/19 shutters opened @ 10 cm."
+                    "remarks": "1/19 shutters opened @5cm."
                 }
             ]
         },
@@ -563,10 +563,10 @@
             "longitude": 75.8242,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "38.80",
-                    "liveStorage": "71.50",
-                    "storagePercentage": "57%",
+                    "date": "18.12.2026",
+                    "waterLevel": "38.88",
+                    "liveStorage": "72.44",
+                    "storagePercentage": "58%",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
@@ -595,15 +595,15 @@
             "longitude": 76.175,
             "data": [
                 {
-                    "date": "17.12.2026",
+                    "date": "18.12.2026",
                     "waterLevel": "757.05",
                     "liveStorage": "34.60",
                     "storagePercentage": "42%",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
-                    "totalOutflow": "1.27",
-                    "outflow": "1.27",
+                    "totalOutflow": "1.26",
+                    "outflow": "1.26",
                     "rainfall": "",
                     "remarks": "3/3 spillway shutters opened @10cm each, Outflow for drinking water"
                 }
@@ -627,20 +627,20 @@
             "longitude": 75.6275,
             "data": [
                 {
-                    "date": "17.12.2026",
-                    "waterLevel": "26.08",
-                    "liveStorage": "45.53",
-                    "storagePercentage": "93%",
+                    "date": "18.12.2026",
+                    "waterLevel": "26.14",
+                    "liveStorage": "46.02",
+                    "storagePercentage": "94%",
                     "inflow": "",
                     "powerHouseDischarge": "",
                     "spillwayRelease": "",
                     "totalOutflow": "0.00",
                     "outflow": "0.00",
                     "rainfall": "",
-                    "remarks": "Yellow മǰ Dams that currently release controlled amounts of water for irrigation purposes or as a precautionary measure"
+                    "remarks": "Red Ƽവ˔് 3rd Stage of alert ̳ ʱ ാംഘǷ ̲ ʱ റിയി˔്"
                 }
             ]
         }
     ],
-    "sourceUrl": "https://sdma.kerala.gov.in/wp-content/uploads/2026/12/IRR-SITE-14.pdf"
+    "sourceUrl": "https://sdma.kerala.gov.in/wp-content/uploads/2026/12/IRR-SITE-15.pdf"
 }
