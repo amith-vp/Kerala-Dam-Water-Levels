@@ -16,6 +16,19 @@
     "longitude": 76.30715,
     "data": [
         {
+            "date": "26.12.2026",
+            "waterLevel": "50.52",
+            "liveStorage": "4.77",
+            "storagePercentage": "20%",
+            "inflow": "",
+            "powerHouseDischarge": "",
+            "spillwayRelease": "",
+            "totalOutflow": "0.69",
+            "outflow": "0.69",
+            "rainfall": "",
+            "remarks": "Sluice shutter opened to RBMC"
+        },
+        {
             "date": "25.12.2026",
             "waterLevel": "50.58",
             "liveStorage": "4.82",
